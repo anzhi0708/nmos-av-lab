@@ -1,0 +1,7 @@
+{
+    "server_address": "",
+    "domain": "local.",
+    "http_port": 3212,
+    "registration_expiry_interval": 12,
+    "registration_heartbeat_interval": 5
+}

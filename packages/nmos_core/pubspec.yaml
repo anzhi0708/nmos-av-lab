@@ -1,0 +1,17 @@
+name: nmos_core
+description: Pure Dart AMWA NMOS IS-04 v1.3 / IS-05 v1.1 protocol implementation for NMOS AV Lab.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  http: ^1.7.0
+  logging: ^1.3.0
+  shelf: ^1.4.3
+  uuid: ^4.7.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

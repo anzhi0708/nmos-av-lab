@@ -1,0 +1,21 @@
+name: nmos_av_lab_integration
+description: Cross-package integration tests for NMOS AV Lab (nmos_core + nmos_network + nmos_media).
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  nmos_core:
+    path: ../packages/nmos_core
+  nmos_media:
+    path: ../packages/nmos_media
+  nmos_network:
+    path: ../packages/nmos_network
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
